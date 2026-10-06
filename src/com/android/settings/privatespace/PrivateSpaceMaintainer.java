@@ -306,7 +306,7 @@ public class PrivateSpaceMaintainer {
      * exists, false otherwise.
      */
     public boolean isPrivateSpaceEntryPointEnabled() {
-        return mUserManager.canAddPrivateProfile() || doesPrivateSpaceExist();
+        return false;
     }
 
     /** Returns the error code for private space creation failure*/
