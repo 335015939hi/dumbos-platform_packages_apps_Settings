@@ -120,13 +120,13 @@
         android:order="-39"
         settings:controller="com.android.settings.system.LogcatLinkPrefController"/>
 
-    <Preference
+    <!--Preference
         android:key="system_multiuser"
         android:title="@string/user_settings_title"
         android:icon="@drawable/ic_settings_multiuser"
         android:order="-45"
         android:fragment="com.android.settings.users.UserSettings"
-        settings:controller="com.android.settings.users.MultiUserPreferenceController"/>
+        settings:controller="com.android.settings.users.MultiUserPreferenceController"/-->
 
     <com.android.settings.spa.preference.ComposePreference
         android:key="developer_options"

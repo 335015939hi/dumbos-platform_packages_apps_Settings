@@ -168,11 +168,11 @@ fun ApnPage(apnDataInit: ApnData, apnDataCur: MutableState<ApnData>, uriInit: Ur
                 enabled = apnData.isFieldEnabled(Telephony.Carriers.APN),
                 errorMessage = validateAPN(apnData.validEnabled, apnData.apn, context)
             ) { apnData = apnData.copy(apn = it) }
-            SettingsOutlinedTextField(
+            /*SettingsOutlinedTextField(
                 value = apnData.proxy,
                 label = stringResource(R.string.apn_http_proxy),
                 enabled = apnData.isFieldEnabled(Telephony.Carriers.PROXY),
-            ) { apnData = apnData.copy(proxy = it) }
+            ) { apnData = apnData.copy(proxy = it) }*/
             SettingsOutlinedTextField(
                 value = apnData.port,
                 label = stringResource(R.string.apn_http_port),
