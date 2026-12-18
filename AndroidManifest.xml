@@ -936,7 +936,8 @@
             android:name="Settings$TetherSettingsActivity"
             android:label="@string/tether_settings_title_all"
             android:exported="true"
-            android:icon="@drawable/ic_homepage_network">
+            android:icon="@drawable/ic_homepage_network"
+            android:enabled="false">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <action android:name="android.settings.TETHER_SETTINGS" />
@@ -974,6 +975,7 @@
                   android:label="@string/tether_settings_title_all"
                   android:clearTaskOnLaunch="true"
                   android:exported="true"
+                  android:enabled="false"
                   android:targetActivity="Settings$TetherSettingsActivity">
             <meta-data android:name="com.android.settings.FRAGMENT_CLASS"
                 android:value="com.android.settings.network.tether.TetherSettings" />
@@ -998,7 +1000,8 @@
             android:name="Settings$VpnSettingsActivity"
             android:label="@string/vpn_settings_title"
             android:exported="true"
-            android:icon="@drawable/ic_homepage_vpn">
+            android:icon="@drawable/ic_homepage_vpn"
+            android:enabled="false">
             <intent-filter android:priority="1">
                 <action android:name="android.settings.VPN_SETTINGS" />
                 <category android:name="android.intent.category.BROWSABLE" />
@@ -4061,7 +4064,8 @@
             android:name="Settings$UserSettingsActivity"
             android:label="@string/user_settings_title"
             android:exported="true"
-            android:icon="@drawable/ic_settings_multiuser">
+            android:icon="@drawable/ic_settings_multiuser"
+            android:enabled="false">
             <intent-filter android:priority="1">
                 <action android:name="android.settings.USER_SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT" />
@@ -5783,24 +5787,27 @@
         <activity
             android:name=".privatespace.PrivateSpaceSetupActivity"
             android:theme="@style/GlifV3Theme.Light"
-            android:exported="false" />
+            android:exported="false"
+            android:enabled="false" />
 
         <activity
             android:name=".privatespace.PrivateSpaceAuthenticationActivity"
             android:theme="@*android:style/Theme.DeviceDefault.Settings.Dialog.NoActionBar"
-            android:exported="false">
+            android:exported="false"
+            android:enabled="false">
             <intent-filter>
                 <action android:name="com.android.settings.action.OPEN_PRIVATE_SPACE_SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT"/>
             </intent-filter>
         </activity>
 
-        <activity android:name=".privatespace.PrivateProfileContextHelperActivity" android:exported="false"/>
+        <activity android:name=".privatespace.PrivateProfileContextHelperActivity" android:exported="false" android:enabled="false"/>
 
         <activity android:name=".privatespace.delete.PrivateSpaceDeleteActivity"
                   android:label="@string/private_space_delete_header"
                   android:theme="@style/GlifV3Theme.Light"
-                  android:exported="false">
+                  android:exported="false"
+                  android:enabled="false">
         </activity>
 
         <receiver android:name=".privatespace.PrivateSpaceBroadcastReceiver"
